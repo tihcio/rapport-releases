@@ -1,0 +1,1 @@
+Release pubbliche di OperisPortable
